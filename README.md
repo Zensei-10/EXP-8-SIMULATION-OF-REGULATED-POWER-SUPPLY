@@ -33,6 +33,7 @@ Procedure
 ________________________________________
 Observation
 
+<img width="551" height="571" alt="Screenshot 2026-12-06 231918" src="https://github.com/user-attachments/assets/df1ae91a-2c91-49bf-bcca-8b0e6a8cb799" />
 
 
 
@@ -48,6 +49,8 @@ The smoothing capacitor is connected across the rectifier output. The capacitor 
 The Zener diode regulator and load are connected. A stable regulated DC output is obtained at the load.
 ________________________________________
 Result
+
+<img width="556" height="572" alt="Screenshot 2026-12-06 231932" src="https://github.com/user-attachments/assets/b883a538-72a6-428d-a621-a52e81e6e1ab" />
 
 
 Thus, the regulated power supply was simulated using LTspice. The output waveform at each stage was observed and analysed, and a stable regulated DC output was obtained at the load. 
